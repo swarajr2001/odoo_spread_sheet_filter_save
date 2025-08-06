@@ -1,1 +1,1 @@
-# odoo_spread_sheet_filter_save  Version 17
+# odoo_spread_sheet_filter_save  Version 18
